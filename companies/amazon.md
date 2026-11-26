@@ -77,7 +77,7 @@ pie showData
 | 182 | 🟢 [Intersection of Two Arrays II](https://codekairo.com/problems/intersection-of-two-arrays-ii?utm_source=github) | Arrays, Hash Table, Two Pointers | — |
 | 184 | 🟢 [Set Mismatch](https://codekairo.com/problems/set-mismatch?utm_source=github) | Arrays, Hash Table, Bit Manipulation | — |
 | 186 | 🟢 [Find Pivot Index](https://codekairo.com/problems/find-pivot-index?utm_source=github) | Arrays, Prefix Sum | — |
-| 187 | 🟢 [Running Sum of 1d Array](https://codekairo.com/problems/running-sum-of-1d-array?utm_source=github) | Arrays, Prefix Sum | 80% |
+| 187 | 🟢 [Running Sum of 1d Array](https://codekairo.com/problems/running-sum-of-1d-array?utm_source=github) | Arrays, Prefix Sum | 80.8% |
 | 188 | 🟢 [How Many Numbers Are Smaller Than the Current Number](https://codekairo.com/problems/how-many-numbers-are-smaller-than-the-current-number?utm_source=github) | Arrays, Hash Table, Counting Sort | — |
 | 189 | 🟢 [Number of Good Pairs](https://codekairo.com/problems/number-of-good-pairs?utm_source=github) | Arrays, Hash Table, Math | — |
 | 190 | 🟢 [Shuffle the Array](https://codekairo.com/problems/shuffle-the-array?utm_source=github) | Arrays | — |
