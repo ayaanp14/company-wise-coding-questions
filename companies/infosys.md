@@ -77,7 +77,7 @@ pie showData
 | 529 | 🟢 [Count Common Words With One Occurrence](https://codekairo.com/problems/count-common-words-with-one-occurrence?utm_source=github) | Arrays, Strings, Hash Table | — |
 | 536 | 🟢 [First Letter to Appear Twice](https://codekairo.com/problems/first-letter-to-appear-twice?utm_source=github) | Strings, Hash Table | — |
 | 548 | 🟢 [Sum of Digits in Base K](https://codekairo.com/problems/sum-of-digits-in-base-k?utm_source=github) | Math | — |
-| 554 | 🟢 [Maximum Number of Balls in a Box](https://codekairo.com/problems/maximum-number-of-balls-in-a-box?utm_source=github) | Math, Hash Table, Counting | — |
+| 554 | 🟢 [Maximum Number of Balls in a Box](https://codekairo.com/problems/maximum-number-of-balls-in-a-box?utm_source=github) | Math, Hash Table, Counting | 0% |
 | 559 | 🟢 [Account Balance After Rounded Purchase](https://codekairo.com/problems/account-balance-after-rounded-purchase?utm_source=github) | Math | — |
 | 570 | 🟢 [Count Symmetric Integers](https://codekairo.com/problems/count-symmetric-integers?utm_source=github) | Math, Enumeration | — |
 | 572 | 🟢 [Number of Common Factors](https://codekairo.com/problems/number-of-common-factors?utm_source=github) | Math, Number Theory, Enumeration | — |

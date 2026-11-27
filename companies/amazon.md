@@ -269,7 +269,7 @@ pie showData
 | 548 | 🟢 [Sum of Digits in Base K](https://codekairo.com/problems/sum-of-digits-in-base-k?utm_source=github) | Math | — |
 | 550 | 🟢 [Count Integers With Even Digit Sum](https://codekairo.com/problems/count-integers-with-even-digit-sum?utm_source=github) | Math, Simulation | — |
 | 553 | 🟢 [Count Square Sum Triples](https://codekairo.com/problems/count-square-sum-triples?utm_source=github) | Math, Enumeration | — |
-| 554 | 🟢 [Maximum Number of Balls in a Box](https://codekairo.com/problems/maximum-number-of-balls-in-a-box?utm_source=github) | Math, Hash Table, Counting | — |
+| 554 | 🟢 [Maximum Number of Balls in a Box](https://codekairo.com/problems/maximum-number-of-balls-in-a-box?utm_source=github) | Math, Hash Table, Counting | 0% |
 | 555 | 🟢 [Check If It Is a Straight Line](https://codekairo.com/problems/check-if-it-is-a-straight-line?utm_source=github) | Arrays, Math, Geometry | — |
 | 556 | 🟢 [Largest Odd Number in String](https://codekairo.com/problems/largest-odd-number-in-string?utm_source=github) | Strings, Math, Greedy | — |
 | 557 | 🟢 [Number of Employees Who Met the Target](https://codekairo.com/problems/number-of-employees-who-met-the-target?utm_source=github) | Arrays | — |
