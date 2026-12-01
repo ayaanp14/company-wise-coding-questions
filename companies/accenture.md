@@ -52,7 +52,7 @@ pie showData
 | 166 | 🟢 [Armstrong Number](https://codekairo.com/problems/armstrong-number?utm_source=github) | Math | — |
 | 172 | 🟢 [Perfect Number](https://codekairo.com/problems/perfect-number?utm_source=github) | Math | — |
 | 174 | 🟢 [Find Greatest Common Divisor of Array](https://codekairo.com/problems/find-greatest-common-divisor-of-array?utm_source=github) | Arrays, Math, Number Theory | — |
-| 187 | 🟢 [Running Sum of 1d Array](https://codekairo.com/problems/running-sum-of-1d-array?utm_source=github) | Arrays, Prefix Sum | 80.8% |
+| 187 | 🟢 [Running Sum of 1d Array](https://codekairo.com/problems/running-sum-of-1d-array?utm_source=github) | Arrays, Prefix Sum | 81.5% |
 | 215 | 🟢 [Length of Last Word](https://codekairo.com/problems/length-of-last-word?utm_source=github) | Strings | — |
 | 476 | 🟢 [Leaders in an Array](https://codekairo.com/problems/leaders-in-an-array?utm_source=github) | Arrays | — |
 | 506 | 🟢 [Chocolate Distribution Problem](https://codekairo.com/problems/chocolate-distribution-problem?utm_source=github) | Arrays, Sorting, Sliding Window | — |
@@ -85,4 +85,4 @@ pie showData
 
 ---
 
-[← All companies](../README.md) · Rebuilt every night from [codekairo.com](https://codekairo.com/challenges/company/accenture?utm_source=github). Last refreshed: November 2026. ⭐ [Star the repo](https://github.com/ayaanp14/company-wise-coding-questions) if it helps.
+[← All companies](../README.md) · Rebuilt every night from [codekairo.com](https://codekairo.com/challenges/company/accenture?utm_source=github). Last refreshed: December 2026. ⭐ [Star the repo](https://github.com/ayaanp14/company-wise-coding-questions) if it helps.

@@ -141,4 +141,4 @@ Spotted a question under the wrong company, or a broken link? [Open an issue](..
 
 ---
 
-Rebuilt every night from [codekairo.com/companies](https://codekairo.com/companies?utm_source=github). Last refreshed: November 2026.
+Rebuilt every night from [codekairo.com/companies](https://codekairo.com/companies?utm_source=github). Last refreshed: December 2026.

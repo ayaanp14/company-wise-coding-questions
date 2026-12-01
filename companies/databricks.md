@@ -50,7 +50,7 @@ pie showData
 
 | # | Question | Topics | Acceptance |
 |---:|---|---|---:|
-| 1 | 🟢 [Two Sum](https://codekairo.com/problems/two-sum?utm_source=github) | Arrays, Hash Table | — |
+| 1 | 🟢 [Two Sum](https://codekairo.com/problems/two-sum?utm_source=github) | Arrays, Hash Table | 60% |
 | 182 | 🟢 [Intersection of Two Arrays II](https://codekairo.com/problems/intersection-of-two-arrays-ii?utm_source=github) | Arrays, Hash Table, Two Pointers | — |
 
 ## Medium (12)
@@ -87,4 +87,4 @@ pie showData
 
 ---
 
-[← All companies](../README.md) · Rebuilt every night from [codekairo.com](https://codekairo.com/challenges/company/databricks?utm_source=github). Last refreshed: November 2026. ⭐ [Star the repo](https://github.com/ayaanp14/company-wise-coding-questions) if it helps.
+[← All companies](../README.md) · Rebuilt every night from [codekairo.com](https://codekairo.com/challenges/company/databricks?utm_source=github). Last refreshed: December 2026. ⭐ [Star the repo](https://github.com/ayaanp14/company-wise-coding-questions) if it helps.

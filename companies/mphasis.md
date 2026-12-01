@@ -50,7 +50,7 @@ pie showData
 
 | # | Question | Topics | Acceptance |
 |---:|---|---|---:|
-| 2 | 🟢 [Reverse String](https://codekairo.com/problems/reverse-string?utm_source=github) | Two Pointers, Strings | — |
+| 2 | 🟢 [Reverse String](https://codekairo.com/problems/reverse-string?utm_source=github) | Two Pointers, Strings | 90% |
 | 3 | 🟢 [Palindrome Number](https://codekairo.com/problems/palindrome-number?utm_source=github) | Math | — |
 | 27 | 🟢 [Valid Palindrome](https://codekairo.com/problems/valid-palindrome?utm_source=github) | Strings, Two Pointers | — |
 | 153 | 🟢 [Add Digits](https://codekairo.com/problems/add-digits?utm_source=github) | Math, Simulation, Number Theory | — |
@@ -76,4 +76,4 @@ pie showData
 
 ---
 
-[← All companies](../README.md) · Rebuilt every night from [codekairo.com](https://codekairo.com/challenges/company/mphasis?utm_source=github). Last refreshed: November 2026. ⭐ [Star the repo](https://github.com/ayaanp14/company-wise-coding-questions) if it helps.
+[← All companies](../README.md) · Rebuilt every night from [codekairo.com](https://codekairo.com/challenges/company/mphasis?utm_source=github). Last refreshed: December 2026. ⭐ [Star the repo](https://github.com/ayaanp14/company-wise-coding-questions) if it helps.

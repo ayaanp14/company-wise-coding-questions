@@ -109,4 +109,4 @@ The 100 questions the most companies have asked, out of 2,039 questions from 63 
 
 ---
 
-Rebuilt every night from [codekairo.com](https://codekairo.com/companies?utm_source=github). Last refreshed: November 2026. ⭐ [Star the repo](https://github.com/ayaanp14/company-wise-coding-questions) if it helps.
+Rebuilt every night from [codekairo.com](https://codekairo.com/companies?utm_source=github). Last refreshed: December 2026. ⭐ [Star the repo](https://github.com/ayaanp14/company-wise-coding-questions) if it helps.

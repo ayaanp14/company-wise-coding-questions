@@ -50,11 +50,11 @@ pie showData
 
 | # | Question | Topics | Acceptance |
 |---:|---|---|---:|
-| 2 | 🟢 [Reverse String](https://codekairo.com/problems/reverse-string?utm_source=github) | Two Pointers, Strings | — |
+| 2 | 🟢 [Reverse String](https://codekairo.com/problems/reverse-string?utm_source=github) | Two Pointers, Strings | 90% |
 | 157 | 🟢 [Excel Sheet Column Number](https://codekairo.com/problems/excel-sheet-column-number?utm_source=github) | Math, Strings | — |
 | 158 | 🟢 [Excel Sheet Column Title](https://codekairo.com/problems/excel-sheet-column-title?utm_source=github) | Math, Strings | — |
 | 159 | 🟢 [Roman to Integer](https://codekairo.com/problems/roman-to-integer?utm_source=github) | Hash Table, Math, Strings | — |
-| 187 | 🟢 [Running Sum of 1d Array](https://codekairo.com/problems/running-sum-of-1d-array?utm_source=github) | Arrays, Prefix Sum | 80.8% |
+| 187 | 🟢 [Running Sum of 1d Array](https://codekairo.com/problems/running-sum-of-1d-array?utm_source=github) | Arrays, Prefix Sum | 81.5% |
 | 191 | 🟢 [Build Array from Permutation](https://codekairo.com/problems/build-array-from-permutation?utm_source=github) | Arrays, Simulation | — |
 | 197 | 🟢 [Max Consecutive Ones](https://codekairo.com/problems/max-consecutive-ones?utm_source=github) | Arrays | — |
 | 199 | 🟢 [Can Place Flowers](https://codekairo.com/problems/can-place-flowers?utm_source=github) | Arrays, Greedy | — |
@@ -512,4 +512,4 @@ pie showData
 
 ---
 
-[← All companies](../README.md) · Rebuilt every night from [codekairo.com](https://codekairo.com/challenges/company/microsoft?utm_source=github). Last refreshed: November 2026. ⭐ [Star the repo](https://github.com/ayaanp14/company-wise-coding-questions) if it helps.
+[← All companies](../README.md) · Rebuilt every night from [codekairo.com](https://codekairo.com/challenges/company/microsoft?utm_source=github). Last refreshed: December 2026. ⭐ [Star the repo](https://github.com/ayaanp14/company-wise-coding-questions) if it helps.

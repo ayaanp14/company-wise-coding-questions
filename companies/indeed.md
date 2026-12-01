@@ -50,7 +50,7 @@ pie showData
 
 | # | Question | Topics | Acceptance |
 |---:|---|---|---:|
-| 1 | 🟢 [Two Sum](https://codekairo.com/problems/two-sum?utm_source=github) | Arrays, Hash Table | — |
+| 1 | 🟢 [Two Sum](https://codekairo.com/problems/two-sum?utm_source=github) | Arrays, Hash Table | 60% |
 | 24 | 🟢 [Merge Sorted Array](https://codekairo.com/problems/merge-sorted-array?utm_source=github) | Arrays, Two Pointers, Sorting | — |
 | 130 | 🟢 [Summary Ranges](https://codekairo.com/problems/summary-ranges?utm_source=github) | Arrays | — |
 | 181 | 🟢 [Intersection of Two Arrays](https://codekairo.com/problems/intersection-of-two-arrays?utm_source=github) | Arrays, Hash Table, Two Pointers | — |
@@ -82,4 +82,4 @@ pie showData
 
 ---
 
-[← All companies](../README.md) · Rebuilt every night from [codekairo.com](https://codekairo.com/challenges/company/indeed?utm_source=github). Last refreshed: November 2026. ⭐ [Star the repo](https://github.com/ayaanp14/company-wise-coding-questions) if it helps.
+[← All companies](../README.md) · Rebuilt every night from [codekairo.com](https://codekairo.com/challenges/company/indeed?utm_source=github). Last refreshed: December 2026. ⭐ [Star the repo](https://github.com/ayaanp14/company-wise-coding-questions) if it helps.

@@ -50,7 +50,7 @@ pie showData
 
 | # | Question | Topics | Acceptance |
 |---:|---|---|---:|
-| 2 | 🟢 [Reverse String](https://codekairo.com/problems/reverse-string?utm_source=github) | Two Pointers, Strings | — |
+| 2 | 🟢 [Reverse String](https://codekairo.com/problems/reverse-string?utm_source=github) | Two Pointers, Strings | 90% |
 | 6 | 🟢 [Valid Anagram](https://codekairo.com/problems/valid-anagram?utm_source=github) | Hash Table, Strings, Sorting | — |
 | 151 | 🟢 [Happy Number](https://codekairo.com/problems/happy-number?utm_source=github) | Hash Table, Math, Two Pointers | — |
 | 152 | 🟢 [Ugly Number](https://codekairo.com/problems/ugly-number?utm_source=github) | Math | — |
@@ -77,7 +77,7 @@ pie showData
 | 182 | 🟢 [Intersection of Two Arrays II](https://codekairo.com/problems/intersection-of-two-arrays-ii?utm_source=github) | Arrays, Hash Table, Two Pointers | — |
 | 184 | 🟢 [Set Mismatch](https://codekairo.com/problems/set-mismatch?utm_source=github) | Arrays, Hash Table, Bit Manipulation | — |
 | 186 | 🟢 [Find Pivot Index](https://codekairo.com/problems/find-pivot-index?utm_source=github) | Arrays, Prefix Sum | — |
-| 187 | 🟢 [Running Sum of 1d Array](https://codekairo.com/problems/running-sum-of-1d-array?utm_source=github) | Arrays, Prefix Sum | 80.8% |
+| 187 | 🟢 [Running Sum of 1d Array](https://codekairo.com/problems/running-sum-of-1d-array?utm_source=github) | Arrays, Prefix Sum | 81.5% |
 | 188 | 🟢 [How Many Numbers Are Smaller Than the Current Number](https://codekairo.com/problems/how-many-numbers-are-smaller-than-the-current-number?utm_source=github) | Arrays, Hash Table, Counting Sort | — |
 | 189 | 🟢 [Number of Good Pairs](https://codekairo.com/problems/number-of-good-pairs?utm_source=github) | Arrays, Hash Table, Math | — |
 | 190 | 🟢 [Shuffle the Array](https://codekairo.com/problems/shuffle-the-array?utm_source=github) | Arrays | — |
@@ -1875,4 +1875,4 @@ pie showData
 
 ---
 
-[← All companies](../README.md) · Rebuilt every night from [codekairo.com](https://codekairo.com/challenges/company/amazon?utm_source=github). Last refreshed: November 2026. ⭐ [Star the repo](https://github.com/ayaanp14/company-wise-coding-questions) if it helps.
+[← All companies](../README.md) · Rebuilt every night from [codekairo.com](https://codekairo.com/challenges/company/amazon?utm_source=github). Last refreshed: December 2026. ⭐ [Star the repo](https://github.com/ayaanp14/company-wise-coding-questions) if it helps.
