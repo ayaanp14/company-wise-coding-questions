@@ -50,7 +50,7 @@ pie showData
 
 | # | Question | Topics | Acceptance |
 |---:|---|---|---:|
-| 1 | 🟢 [Two Sum](https://codekairo.com/problems/two-sum?utm_source=github) | Arrays, Hash Table | 60% |
+| 1 | 🟢 [Two Sum](https://codekairo.com/problems/two-sum?utm_source=github) | Arrays, Hash Table | 61.3% |
 | 35 | 🟢 [Word Pattern](https://codekairo.com/problems/word-pattern?utm_source=github) | Strings, Hash Table | — |
 | 38 | 🟢 [Find the Index of the First Occurrence in a String](https://codekairo.com/problems/find-first-occurrence-in-string?utm_source=github) | Strings, Two Pointers | — |
 

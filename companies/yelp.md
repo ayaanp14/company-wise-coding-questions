@@ -50,7 +50,7 @@ pie showData
 
 | # | Question | Topics | Acceptance |
 |---:|---|---|---:|
-| 1 | 🟢 [Two Sum](https://codekairo.com/problems/two-sum?utm_source=github) | Arrays, Hash Table | 60% |
+| 1 | 🟢 [Two Sum](https://codekairo.com/problems/two-sum?utm_source=github) | Arrays, Hash Table | 61.3% |
 | 6 | 🟢 [Valid Anagram](https://codekairo.com/problems/valid-anagram?utm_source=github) | Hash Table, Strings, Sorting | — |
 | 28 | 🟢 [Longest Common Prefix](https://codekairo.com/problems/longest-common-prefix?utm_source=github) | Strings | — |
 | 34 | 🟢 [Isomorphic Strings](https://codekairo.com/problems/isomorphic-strings?utm_source=github) | Strings, Hash Table | — |

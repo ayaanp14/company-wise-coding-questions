@@ -50,7 +50,7 @@ pie showData
 
 | # | Question | Topics | Acceptance |
 |---:|---|---|---:|
-| 1 | 🟢 [Two Sum](https://codekairo.com/problems/two-sum?utm_source=github) | Arrays, Hash Table | 60% |
+| 1 | 🟢 [Two Sum](https://codekairo.com/problems/two-sum?utm_source=github) | Arrays, Hash Table | 61.3% |
 | 4 | 🟢 [Valid Parentheses](https://codekairo.com/problems/valid-parentheses?utm_source=github) | Strings, Stack | — |
 | 10 | 🟢 [Contains Duplicate](https://codekairo.com/problems/contains-duplicate?utm_source=github) | Arrays, Hash Table, Sorting | — |
 | 19 | 🟢 [Single Number](https://codekairo.com/problems/single-number?utm_source=github) | Arrays, Bit Manipulation | — |
