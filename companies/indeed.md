@@ -50,7 +50,7 @@ pie showData
 
 | # | Question | Topics | Acceptance |
 |---:|---|---|---:|
-| 1 | 🟢 [Two Sum](https://codekairo.com/problems/two-sum?utm_source=github) | Arrays, Hash Table | 62.5% |
+| 1 | 🟢 [Two Sum](https://codekairo.com/problems/two-sum?utm_source=github) | Arrays, Hash Table | 63.6% |
 | 24 | 🟢 [Merge Sorted Array](https://codekairo.com/problems/merge-sorted-array?utm_source=github) | Arrays, Two Pointers, Sorting | — |
 | 130 | 🟢 [Summary Ranges](https://codekairo.com/problems/summary-ranges?utm_source=github) | Arrays | — |
 | 181 | 🟢 [Intersection of Two Arrays](https://codekairo.com/problems/intersection-of-two-arrays?utm_source=github) | Arrays, Hash Table, Two Pointers | — |
