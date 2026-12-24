@@ -48,7 +48,7 @@ pie showData
 
 | # | Question | Topics | Acceptance |
 |---:|---|---|---:|
-| 2 | 🟢 [Reverse String](https://codekairo.com/problems/reverse-string?utm_source=github) | Two Pointers, Strings | 92% |
+| 2 | 🟢 [Reverse String](https://codekairo.com/problems/reverse-string?utm_source=github) | Two Pointers, Strings | 92.3% |
 | 162 | 🟢 [Plus One](https://codekairo.com/problems/plus-one?utm_source=github) | Arrays, Math | — |
 | 164 | 🟢 [Fibonacci Number](https://codekairo.com/problems/fibonacci-number?utm_source=github) | Math, Dynamic Programming, Recursion | — |
 | 166 | 🟢 [Armstrong Number](https://codekairo.com/problems/armstrong-number?utm_source=github) | Math | — |
@@ -61,7 +61,7 @@ pie showData
 | 174 | 🟢 [Find Greatest Common Divisor of Array](https://codekairo.com/problems/find-greatest-common-divisor-of-array?utm_source=github) | Arrays, Math, Number Theory | — |
 | 178 | 🟢 [Find Numbers with Even Number of Digits](https://codekairo.com/problems/find-numbers-with-even-number-of-digits?utm_source=github) | Arrays, Math | — |
 | 186 | 🟢 [Find Pivot Index](https://codekairo.com/problems/find-pivot-index?utm_source=github) | Arrays, Prefix Sum | — |
-| 192 | 🟢 [Concatenation of Array](https://codekairo.com/problems/concatenation-of-array?utm_source=github) | Arrays, Simulation | — |
+| 192 | 🟢 [Concatenation of Array](https://codekairo.com/problems/concatenation-of-array?utm_source=github) | Arrays, Simulation | 100% |
 | 197 | 🟢 [Max Consecutive Ones](https://codekairo.com/problems/max-consecutive-ones?utm_source=github) | Arrays | — |
 | 215 | 🟢 [Length of Last Word](https://codekairo.com/problems/length-of-last-word?utm_source=github) | Strings | — |
 | 227 | 🟢 [Check if the Sentence Is Pangram](https://codekairo.com/problems/check-if-the-sentence-is-pangram?utm_source=github) | Hash Table, Strings | — |
