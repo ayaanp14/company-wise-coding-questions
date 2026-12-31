@@ -54,7 +54,7 @@ pie showData
 
 | # | Question | Topics | Acceptance |
 |---:|---|---|---:|
-| 29 | 🟡 [Longest Substring Without Repeating Characters](https://codekairo.com/problems/longest-substring-without-repeating-characters?utm_source=github) | Strings, Sliding Window, Hash Table | — |
+| 29 | 🟡 [Longest Substring Without Repeating Characters](https://codekairo.com/problems/longest-substring-without-repeating-characters?utm_source=github) | Strings, Sliding Window, Hash Table | 40.9% |
 | 44 | 🟡 [Container With Most Water](https://codekairo.com/problems/container-with-most-water?utm_source=github) | Arrays, Two Pointers, Greedy | — |
 | 75 | 🟡 [Asteroid Collision](https://codekairo.com/problems/asteroid-collision?utm_source=github) | Arrays, Stack, Simulation | — |
 | 79 | 🟡 [Gas Station](https://codekairo.com/problems/gas-station?utm_source=github) | Arrays, Greedy | — |

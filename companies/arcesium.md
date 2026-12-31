@@ -49,7 +49,7 @@ pie showData
 | # | Question | Topics | Acceptance |
 |---:|---|---|---:|
 | 8 | 🟡 [Maximum Subarray](https://codekairo.com/problems/maximum-subarray?utm_source=github) | Arrays, Dynamic Programming, Divide and Conquer | — |
-| 29 | 🟡 [Longest Substring Without Repeating Characters](https://codekairo.com/problems/longest-substring-without-repeating-characters?utm_source=github) | Strings, Sliding Window, Hash Table | — |
+| 29 | 🟡 [Longest Substring Without Repeating Characters](https://codekairo.com/problems/longest-substring-without-repeating-characters?utm_source=github) | Strings, Sliding Window, Hash Table | 40.9% |
 | 47 | 🟡 [Minimum Size Subarray Sum](https://codekairo.com/problems/minimum-size-subarray-sum?utm_source=github) | Arrays, Sliding Window, Prefix Sum | — |
 | 62 | 🟡 [Koko Eating Bananas](https://codekairo.com/problems/koko-eating-bananas?utm_source=github) | Arrays, Binary Search | — |
 | 792 | 🟡 [Maximize the Confusion of an Exam](https://codekairo.com/problems/maximize-the-confusion-of-an-exam?utm_source=github) | Strings, Sliding Window, Prefix Sum | — |

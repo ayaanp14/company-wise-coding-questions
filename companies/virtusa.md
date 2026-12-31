@@ -63,7 +63,7 @@ pie showData
 | # | Question | Topics | Acceptance |
 |---:|---|---|---:|
 | 15 | 🟡 [Rotate Array](https://codekairo.com/problems/rotate-array?utm_source=github) | Arrays, Math, Two Pointers | — |
-| 29 | 🟡 [Longest Substring Without Repeating Characters](https://codekairo.com/problems/longest-substring-without-repeating-characters?utm_source=github) | Strings, Sliding Window, Hash Table | — |
+| 29 | 🟡 [Longest Substring Without Repeating Characters](https://codekairo.com/problems/longest-substring-without-repeating-characters?utm_source=github) | Strings, Sliding Window, Hash Table | 40.9% |
 | 150 | 🟡 [Count Primes](https://codekairo.com/problems/count-primes?utm_source=github) | Math, Sieve of Eratosthenes | — |
 | 210 | 🟡 [Reverse Words in a String](https://codekairo.com/problems/reverse-words-in-a-string?utm_source=github) | Two Pointers, Strings | — |
 

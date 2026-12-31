@@ -60,7 +60,7 @@ pie showData
 |---:|---|---|---:|
 | 8 | 🟡 [Maximum Subarray](https://codekairo.com/problems/maximum-subarray?utm_source=github) | Arrays, Dynamic Programming, Divide and Conquer | — |
 | 22 | 🟡 [Longest Consecutive Sequence](https://codekairo.com/problems/longest-consecutive-sequence?utm_source=github) | Arrays, Hash Table, Union Find | — |
-| 29 | 🟡 [Longest Substring Without Repeating Characters](https://codekairo.com/problems/longest-substring-without-repeating-characters?utm_source=github) | Strings, Sliding Window, Hash Table | — |
+| 29 | 🟡 [Longest Substring Without Repeating Characters](https://codekairo.com/problems/longest-substring-without-repeating-characters?utm_source=github) | Strings, Sliding Window, Hash Table | 40.9% |
 | 62 | 🟡 [Koko Eating Bananas](https://codekairo.com/problems/koko-eating-bananas?utm_source=github) | Arrays, Binary Search | — |
 | 78 | 🟡 [Jump Game II](https://codekairo.com/problems/jump-game-ii?utm_source=github) | Arrays, Greedy, Dynamic Programming | — |
 | 102 | 🟡 [Top K Frequent Elements](https://codekairo.com/problems/top-k-frequent-elements?utm_source=github) | Arrays, Heap, Hash Table | — |

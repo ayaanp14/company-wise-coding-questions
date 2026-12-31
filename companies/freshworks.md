@@ -56,7 +56,7 @@ pie showData
 | # | Question | Topics | Acceptance |
 |---:|---|---|---:|
 | 12 | 🟡 [Product of Array Except Self](https://codekairo.com/problems/product-of-array-except-self?utm_source=github) | Arrays, Prefix Sum | — |
-| 29 | 🟡 [Longest Substring Without Repeating Characters](https://codekairo.com/problems/longest-substring-without-repeating-characters?utm_source=github) | Strings, Sliding Window, Hash Table | — |
+| 29 | 🟡 [Longest Substring Without Repeating Characters](https://codekairo.com/problems/longest-substring-without-repeating-characters?utm_source=github) | Strings, Sliding Window, Hash Table | 40.9% |
 | 44 | 🟡 [Container With Most Water](https://codekairo.com/problems/container-with-most-water?utm_source=github) | Arrays, Two Pointers, Greedy | — |
 | 58 | 🟡 [Search in Rotated Sorted Array](https://codekairo.com/problems/search-in-rotated-sorted-array?utm_source=github) | Arrays, Binary Search | — |
 | 126 | 🟡 [Meeting Rooms II](https://codekairo.com/problems/meeting-rooms-ii?utm_source=github) | Arrays, Sorting, Heap | — |

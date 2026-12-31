@@ -63,7 +63,7 @@ pie showData
 | # | Question | Topics | Acceptance |
 |---:|---|---|---:|
 | 22 | 🟡 [Longest Consecutive Sequence](https://codekairo.com/problems/longest-consecutive-sequence?utm_source=github) | Arrays, Hash Table, Union Find | — |
-| 29 | 🟡 [Longest Substring Without Repeating Characters](https://codekairo.com/problems/longest-substring-without-repeating-characters?utm_source=github) | Strings, Sliding Window, Hash Table | — |
+| 29 | 🟡 [Longest Substring Without Repeating Characters](https://codekairo.com/problems/longest-substring-without-repeating-characters?utm_source=github) | Strings, Sliding Window, Hash Table | 40.9% |
 | 100 | 🟡 [Kth Largest Element in an Array](https://codekairo.com/problems/kth-largest-element-in-an-array?utm_source=github) | Arrays, Heap, Quickselect | — |
 | 102 | 🟡 [Top K Frequent Elements](https://codekairo.com/problems/top-k-frequent-elements?utm_source=github) | Arrays, Heap, Hash Table | — |
 | 118 | 🟡 [Number of Islands](https://codekairo.com/problems/number-of-islands?utm_source=github) | Arrays, Matrix, Depth-First Search | — |

@@ -67,7 +67,7 @@ pie showData
 | # | Question | Topics | Acceptance |
 |---:|---|---|---:|
 | 8 | 🟡 [Maximum Subarray](https://codekairo.com/problems/maximum-subarray?utm_source=github) | Arrays, Dynamic Programming, Divide and Conquer | — |
-| 29 | 🟡 [Longest Substring Without Repeating Characters](https://codekairo.com/problems/longest-substring-without-repeating-characters?utm_source=github) | Strings, Sliding Window, Hash Table | — |
+| 29 | 🟡 [Longest Substring Without Repeating Characters](https://codekairo.com/problems/longest-substring-without-repeating-characters?utm_source=github) | Strings, Sliding Window, Hash Table | 40.9% |
 | 30 | 🟡 [Longest Palindromic Substring](https://codekairo.com/problems/longest-palindromic-substring?utm_source=github) | Strings, Dynamic Programming | — |
 | 31 | 🟡 [Palindromic Substrings](https://codekairo.com/problems/palindromic-substrings?utm_source=github) | Strings, Dynamic Programming | — |
 | 47 | 🟡 [Minimum Size Subarray Sum](https://codekairo.com/problems/minimum-size-subarray-sum?utm_source=github) | Arrays, Sliding Window, Prefix Sum | — |

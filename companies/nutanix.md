@@ -57,7 +57,7 @@ pie showData
 
 | # | Question | Topics | Acceptance |
 |---:|---|---|---:|
-| 29 | 🟡 [Longest Substring Without Repeating Characters](https://codekairo.com/problems/longest-substring-without-repeating-characters?utm_source=github) | Strings, Sliding Window, Hash Table | — |
+| 29 | 🟡 [Longest Substring Without Repeating Characters](https://codekairo.com/problems/longest-substring-without-repeating-characters?utm_source=github) | Strings, Sliding Window, Hash Table | 40.9% |
 | 74 | 🟡 [Decode String](https://codekairo.com/problems/decode-string?utm_source=github) | Strings, Stack, Recursion | — |
 | 76 | 🟡 [Car Fleet](https://codekairo.com/problems/car-fleet?utm_source=github) | Arrays, Stack, Sorting | — |
 | 85 | 🟡 [Task Scheduler](https://codekairo.com/problems/task-scheduler?utm_source=github) | Arrays, Greedy, Heap | — |

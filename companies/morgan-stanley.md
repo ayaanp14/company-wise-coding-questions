@@ -65,7 +65,7 @@ pie showData
 |---:|---|---|---:|
 | 8 | 🟡 [Maximum Subarray](https://codekairo.com/problems/maximum-subarray?utm_source=github) | Arrays, Dynamic Programming, Divide and Conquer | — |
 | 20 | 🟡 [Maximum Product Subarray](https://codekairo.com/problems/maximum-product-subarray?utm_source=github) | Arrays, Dynamic Programming | — |
-| 29 | 🟡 [Longest Substring Without Repeating Characters](https://codekairo.com/problems/longest-substring-without-repeating-characters?utm_source=github) | Strings, Sliding Window, Hash Table | — |
+| 29 | 🟡 [Longest Substring Without Repeating Characters](https://codekairo.com/problems/longest-substring-without-repeating-characters?utm_source=github) | Strings, Sliding Window, Hash Table | 40.9% |
 | 50 | 🟡 [Sort Colors](https://codekairo.com/problems/sort-colors?utm_source=github) | Arrays, Two Pointers, Sorting | — |
 | 67 | 🟡 [Daily Temperatures](https://codekairo.com/problems/daily-temperatures?utm_source=github) | Arrays, Stack, Monotonic Stack | — |
 | 77 | 🟡 [Jump Game](https://codekairo.com/problems/jump-game?utm_source=github) | Arrays, Greedy, Dynamic Programming | — |
